@@ -57,7 +57,7 @@ export const homeStyles = StyleSheet.create({
 
   greetingEmail: {
     fontSize: 13.5,
-    color: "#2563EB",
+    color: "#089e92",
     fontWeight: "600",
     marginTop: 2,
   },

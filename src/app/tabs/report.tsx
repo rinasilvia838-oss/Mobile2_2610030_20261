@@ -11,7 +11,7 @@ export default function ReportScreen() {
     >
       <View style={tabStyles.card}>
         <View style={tabStyles.badgeBlue}>
-          <Ionicons name="bar-chart" size={14} color="#2563EB" />
+          <Ionicons name="bar-chart" size={14} color="#089e92" />
           <Text style={tabStyles.badgeBlueText}>Ringkasan Penjualan</Text>
         </View>
         <Text style={[tabStyles.sectionTitle, { marginTop: 10 }]}>Laporan Toko</Text>

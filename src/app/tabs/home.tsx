@@ -75,7 +75,7 @@ export default function HomeScreen() {
               onPress={() => handleMenuPress("Produk", "/produk")}
             >
               <View style={[homeStyles.menuIconWrapper, homeStyles.iconBgBlue]}>
-                <Ionicons name="cube" size={26} color="#2563EB" />
+                <Ionicons name="cube" size={26} color="#089e92" />
               </View>
               <Text style={homeStyles.menuLabel}>Produk</Text>
             </TouchableOpacity>

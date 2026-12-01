@@ -40,7 +40,7 @@ export default function TransaksiScreen() {
         <View key={trx.id} style={tabStyles.listItemCard}>
           <View style={tabStyles.listItemLeft}>
             <View style={tabStyles.iconBox}>
-              <Ionicons name="cart-outline" size={20} color="#2563EB" />
+              <Ionicons name="cart-outline" size={20} color="#089e92" />
             </View>
 
             <View>

@@ -330,7 +330,7 @@ export default function ProfilScreen() {
                 }}
               />
             ) : (
-              <Ionicons name="person" size={40} color="#9e0856" />
+              <Ionicons name="person" size={40} color="#089e92" />
             )}
             {uploadingPhoto && (
               <View style={tabStyles.avatarOverlayLoading}>
@@ -351,7 +351,7 @@ export default function ProfilScreen() {
               disabled={uploadingPhoto}
               onPress={() => handlePickPhoto("camera")}
             >
-              <Ionicons name="camera-outline" size={18} color="#9e0856" />
+              <Ionicons name="camera-outline" size={18} color="#089e92" />
               <Text style={tabStyles.photoActionButtonText}>Kamera</Text>
             </TouchableOpacity>
 
@@ -361,7 +361,7 @@ export default function ProfilScreen() {
               disabled={uploadingPhoto}
               onPress={() => handlePickPhoto("gallery")}
             >
-              <Ionicons name="images-outline" size={18} color="#9e0856" />
+              <Ionicons name="images-outline" size={18} color="#089e92" />
               <Text style={tabStyles.photoActionButtonText}>Galeri</Text>
             </TouchableOpacity>
           </View>
@@ -394,7 +394,7 @@ export default function ProfilScreen() {
             <Ionicons
               name="person-circle-outline"
               size={18}
-              color={activeTab === "profil" ? "#9e0856" : "#64748B"}
+              color={activeTab === "profil" ? "#089e92" : "#64748B"}
             />
             <Text
               style={[
@@ -416,7 +416,7 @@ export default function ProfilScreen() {
             <Ionicons
               name="key-outline"
               size={18}
-              color={activeTab === "password" ? "#9e0856" : "#64748B"}
+              color={activeTab === "password" ? "#089e92" : "#64748B"}
             />
             <Text
               style={[

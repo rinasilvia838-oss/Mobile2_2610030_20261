@@ -1,7 +1,7 @@
 import { StyleSheet } from "react-native";
 
 export const tabNavColors = {
-  active: "#9e0856",
+  active: "#089e92",
   inactive: "#64748B",
   headerBg: "#FFFFFF",
   headerTint: "#0F172A",
@@ -85,7 +85,7 @@ export const tabStyles = StyleSheet.create({
   badgeBlueText: {
     fontSize: 11.5,
     fontWeight: "700",
-    color: "#9e0856",
+    color: "#089e92",
   },
   badgeGreen: {
     alignSelf: "flex-start",
@@ -150,7 +150,7 @@ export const tabStyles = StyleSheet.create({
   listItemPrice: {
     fontSize: 13.5,
     fontWeight: "700",
-    color: "#9e0856",
+    color: "#089e92",
   },
   statGrid: {
     flexDirection: "row",
@@ -291,7 +291,7 @@ export const tabStyles = StyleSheet.create({
     color: "#64748B",
   },
   segmentTextActive: {
-    color: "#9e0856",
+    color: "#089e92",
     fontWeight: "700",
   },
   formGroup: {
@@ -330,7 +330,7 @@ export const tabStyles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 8,
-    backgroundColor: "#9e0856",
+    backgroundColor: "#089e92",
     borderRadius: 13,
     height: 48,
     marginTop: 4,
