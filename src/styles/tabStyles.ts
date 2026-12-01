@@ -1,8 +1,7 @@
 import { StyleSheet } from "react-native";
 
-// Warna navigasi tab
 export const tabNavColors = {
-  active: "#2563EB",
+  active: "#9e0856",
   inactive: "#64748B",
   headerBg: "#FFFFFF",
   headerTint: "#0F172A",
@@ -10,9 +9,7 @@ export const tabNavColors = {
   border: "#E2E8F0",
 };
 
-// Style navigasi dan komponen aplikasi
 export const tabStyles = StyleSheet.create({
-  // Tab Navigation
   tabBar: {
     backgroundColor: "#FFFFFF",
     borderTopWidth: 1,
@@ -23,51 +20,40 @@ export const tabStyles = StyleSheet.create({
     shadowRadius: 12,
     elevation: 8,
   },
-
   tabBarItem: {
     paddingTop: 6,
     alignItems: "center",
     justifyContent: "center",
   },
-
   tabBarLabel: {
     fontSize: 11,
     fontWeight: "600",
     marginTop: 3,
   },
-
   iconContainer: {
     width: 28,
     height: 28,
     alignItems: "center",
     justifyContent: "center",
   },
-
-  // Header
   headerStyle: {
     backgroundColor: "#FFFFFF",
     borderBottomWidth: 1,
     borderBottomColor: "#E2E8F0",
   },
-
   headerTitleStyle: {
     fontWeight: "700",
     fontSize: 17,
     color: "#0F172A",
   },
-
-  // Screen Container
   screenContainer: {
     flex: 1,
     backgroundColor: "#F8FAFC",
   },
-
   scrollContent: {
     padding: 20,
     gap: 14,
   },
-
-  // Card
   card: {
     backgroundColor: "#FFFFFF",
     borderRadius: 18,
@@ -80,15 +66,12 @@ export const tabStyles = StyleSheet.create({
     shadowRadius: 12,
     elevation: 2,
   },
-
   cardHeaderRow: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
     marginBottom: 10,
   },
-
-  // Badge Biru
   badgeBlue: {
     alignSelf: "flex-start",
     flexDirection: "row",
@@ -99,14 +82,11 @@ export const tabStyles = StyleSheet.create({
     paddingVertical: 5,
     borderRadius: 999,
   },
-
   badgeBlueText: {
     fontSize: 11.5,
     fontWeight: "700",
-    color: "#2563EB",
+    color: "#9e0856",
   },
-
-  // Badge Hijau
   badgeGreen: {
     alignSelf: "flex-start",
     flexDirection: "row",
@@ -117,28 +97,22 @@ export const tabStyles = StyleSheet.create({
     paddingVertical: 5,
     borderRadius: 999,
   },
-
   badgeGreenText: {
     fontSize: 11.5,
     fontWeight: "700",
     color: "#059669",
   },
-
-  // Judul Section
   sectionTitle: {
     fontSize: 18,
     fontWeight: "800",
     color: "#0F172A",
   },
-
   sectionSubtitle: {
     fontSize: 13,
     color: "#64748B",
     lineHeight: 19,
     marginTop: 4,
   },
-
-  // List Item
   listItemCard: {
     backgroundColor: "#FFFFFF",
     borderRadius: 14,
@@ -149,14 +123,12 @@ export const tabStyles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
   },
-
   listItemLeft: {
     flexDirection: "row",
     alignItems: "center",
     gap: 12,
     flex: 1,
   },
-
   iconBox: {
     width: 42,
     height: 42,
@@ -165,31 +137,25 @@ export const tabStyles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-
   listItemTitle: {
     fontSize: 14,
     fontWeight: "700",
     color: "#0F172A",
   },
-
   listItemMeta: {
     fontSize: 12,
     color: "#64748B",
     marginTop: 2,
   },
-
   listItemPrice: {
     fontSize: 13.5,
     fontWeight: "700",
-    color: "#2563EB",
+    color: "#9e0856",
   },
-
-  // Statistik
   statGrid: {
     flexDirection: "row",
     gap: 12,
   },
-
   statCard: {
     flex: 1,
     backgroundColor: "#FFFFFF",
@@ -198,34 +164,30 @@ export const tabStyles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#E2E8F0",
   },
-
   statLabel: {
     fontSize: 12,
     color: "#64748B",
     fontWeight: "600",
   },
-
   statValue: {
     fontSize: 18,
     fontWeight: "800",
     color: "#0F172A",
     marginTop: 6,
   },
-
-  // Profil
   profileAvatar: {
-    width: 64,
-    height: 64,
-    borderRadius: 32,
+    width: 92,
+    height: 92,
+    borderRadius: 46,
     backgroundColor: "#EFF6FF",
     borderWidth: 2,
     borderColor: "#DBEAFE",
     alignItems: "center",
     justifyContent: "center",
     marginBottom: 12,
+    overflow: "hidden",
+    position: "relative",
   },
-
-  // Logout
   logoutButton: {
     flexDirection: "row",
     alignItems: "center",
@@ -238,10 +200,147 @@ export const tabStyles = StyleSheet.create({
     height: 50,
     marginTop: 6,
   },
-
   logoutButtonText: {
     fontSize: 14,
     fontWeight: "700",
     color: "#DC2626",
+  },
+  profileHeaderCard: {
+    backgroundColor: "#FFFFFF",
+    borderRadius: 20,
+    padding: 20,
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
+    alignItems: "center",
+    shadowColor: "#0F172A",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.05,
+    shadowRadius: 12,
+    elevation: 2,
+  },
+  profileAvatarImage: {
+    width: "100%",
+    height: "100%",
+  },
+  avatarOverlayLoading: {
+    position: "absolute",
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
+    backgroundColor: "rgba(15, 23, 42, 0.45)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  photoActionRow: {
+    flexDirection: "row",
+    gap: 10,
+    marginTop: 14,
+    width: "100%",
+  },
+  photoActionButton: {
+    flex: 1,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 6,
+    backgroundColor: "#EFF6FF",
+    borderWidth: 1,
+    borderColor: "#BFDBFE",
+    borderRadius: 12,
+    height: 40,
+  },
+  photoActionButtonText: {
+    fontSize: 13,
+    fontWeight: "700",
+    color: "#9e0856",
+  },
+  photoHintText: {
+    fontSize: 11.5,
+    color: "#64748B",
+    marginTop: 8,
+    textAlign: "center",
+  },
+  segmentContainer: {
+    flexDirection: "row",
+    backgroundColor: "#E2E8F0",
+    borderRadius: 14,
+    padding: 4,
+    gap: 4,
+  },
+  segmentButton: {
+    flex: 1,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 6,
+    height: 40,
+    borderRadius: 10,
+  },
+  segmentButtonActive: {
+    backgroundColor: "#FFFFFF",
+    shadowColor: "#0F172A",
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.06,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  segmentText: {
+    fontSize: 13,
+    fontWeight: "600",
+    color: "#64748B",
+  },
+  segmentTextActive: {
+    color: "#9e0856",
+    fontWeight: "700",
+  },
+  formGroup: {
+    marginBottom: 14,
+  },
+  formLabel: {
+    fontSize: 12.5,
+    fontWeight: "600",
+    color: "#334155",
+    marginBottom: 6,
+  },
+  inputWrapper: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#F8FAFC",
+    borderWidth: 1.5,
+    borderColor: "#E2E8F0",
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    height: 48,
+  },
+  inputIcon: {
+    marginRight: 9,
+  },
+  textInput: {
+    flex: 1,
+    fontSize: 14,
+    color: "#0F172A",
+  },
+  eyeToggle: {
+    paddingLeft: 8,
+    paddingVertical: 4,
+  },
+  saveButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    backgroundColor: "#9e0856",
+    borderRadius: 13,
+    height: 48,
+    marginTop: 4,
+  },
+  saveButtonDisabled: {
+    opacity: 0.65,
+  },
+  saveButtonText: {
+    fontSize: 14,
+    fontWeight: "700",
+    color: "#FFFFFF",
   },
 });
