@@ -1,5 +1,6 @@
 
-export const API_BASE_URL = "http://192.168.1.36:8000/api";
+export const API_BASE_URL =process.env.EXPO_PUBLIC_API_URL ??
+  "https://laravel261003020261-production.up.railway.app/api";
 export const API_ORIGIN = API_BASE_URL.replace(/\/api\/?$/, "");
 
 export const API_ENDPOINTS = {
